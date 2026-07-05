@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magic In — Cvećara, Vrnjačka Banja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<body>
+
+<div class="topbar">🌿 Besplatna dostava u Vrnjačkoj Banji za porudžbine preko <span>5.000 RSD</span> — dostava do 20h</div>
+
+<header>
+  <div class="nav">
+    <a href="#home" class="logo">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 4C21 10 24 13 30 14C24 15 21 18 20 24C19 18 16 15 10 14C16 13 19 10 20 4Z" fill="#C79A54"/>
+        <circle cx="20" cy="30" r="5" fill="#E4A9A6"/>
+        <path d="M15 30C13 27 13 24 15 22" stroke="#7C9473" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M25 30C27 27 27 24 25 22" stroke="#7C9473" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      Magic <em>In</em>
+    </a>
+    <nav class="nav-links">
+      <a href="#home">Početna</a>
+      <a href="#o-nama">O nama</a>
+      <a href="#buketi">Buketi</a>
+      <a href="#prigode">Prilike</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+381630000000" class="btn-ghost" style="display:none">Pozovi</a>
+      <a href="#kontakt" class="btn btn-primary">Poruči buket</a>
+      <button class="burger" id="burger" aria-label="Otvori meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav-links" id="mobileMenu" style="display:none;flex-direction:column;gap:0;padding:0 32px 20px;">
+    <a href="#home" style="padding:12px 0;">Početna</a>
+    <a href="#o-nama" style="padding:12px 0;">O nama</a>
+    <a href="#buketi" style="padding:12px 0;">Buketi</a>
+    <a href="#prigode" style="padding:12px 0;">Prilike</a>
+    <a href="#kontakt" style="padding:12px 0;">Kontakt</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <svg class="hero-arch" viewBox="0 0 640 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20 200C60 60 220 10 320 10C420 10 580 60 620 200" stroke="#C79A54" stroke-width="1.6" stroke-linecap="round"/>
+    <g stroke="#7C9473" stroke-width="1.4" stroke-linecap="round" fill="none">
+      <path d="M60 176C74 160 78 148 74 134"/>
+      <path d="M74 134C86 138 96 134 100 122"/>
+      <path d="M120 108C132 96 136 84 132 70"/>
+      <path d="M320 10C320 26 314 36 300 42"/>
+      <path d="M320 10C320 26 326 36 340 42"/>
+      <path d="M520 108C508 96 504 84 508 70"/>
+      <path d="M560 158C548 146 544 134 548 120"/>
+    </g>
+    <g fill="#E4A9A6">
+      <circle cx="74" cy="134" r="5.5"/>
+      <circle cx="132" cy="70" r="5"/>
+      <circle cx="508" cy="70" r="5"/>
+      <circle cx="548" cy="120" r="5.5"/>
+    </g>
+    <g fill="#C79A54">
+      <circle cx="100" cy="122" r="3.4"/>
+      <circle cx="300" cy="42" r="3.4"/>
+      <circle cx="340" cy="42" r="3.4"/>
+      <circle cx="520" cy="108" r="3.4"/>
+    </g>
+  </svg>
+
+  <div class="hero-copy">
+    <span class="eyebrow">Cvećara u srcu Vrnjačke Banje</span>
+    <h1 style="margin-top:14px;">Čarolija koja<br> stane u <i>jedan buket</i></h1>
+    <p class="lead">Ručno vezani buketi i aranžmani od cveća nabavljenog svakog jutra — za rođendane, venčanja i trenutke kada obična poruka nije dovoljna.</p>
+    <div class="hero-actions">
+      <a href="#kontakt" class="btn btn-primary">Poruči buket</a>
+      <a href="#buketi" class="btn btn-outline">Pogledaj kolekciju</a>
+    </div>
+    <div class="hero-tags">
+      <div class="hero-tag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12l5 5L20 7"/></svg>
+        Sveže cveće svakog jutra
+      </div>
+      <div class="hero-tag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12l5 5L20 7"/></svg>
+        Dostava na teritoriji Vrnjačke Banje, Kraljeva, Trstenika i Krusevca
+      </div>
+      <div class="hero-tag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12l5 5L20 7"/></svg>
+        Ručna izrada, po meri
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal">
+    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1000&auto=format&fit=crop" alt="Buket svežeg cveća u pripremi">
+    <div class="hero-badge">
+      <div class="dot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9.5-9C.5 8 3 4 7 4c2 0 4 1.2 5 3 1-1.8 3-3 5-3 4 0 6.5 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg>
+      </div>
+      <div>
+        <strong>500+ buketa</strong>
+        <span>isporučeno ove godine</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 220 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 17C40 4 80 30 110 17C140 4 180 30 218 17" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+    <circle cx="55" cy="20" r="3" fill="currentColor"/>
+    <circle cx="165" cy="14" r="3" fill="currentColor"/>
+  </svg>
+</div>
+
+<section class="about" id="o-nama">
+  <div class="about-visual reveal">
+    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=900&auto=format&fit=crop" alt="Vlasnica cvećare Magic In slaže buket">
+  </div>
+  <div class="about-copy reveal">
+    <span class="eyebrow">Naša priča</span>
+    <h2>Od malog ćoška do <br>omiljene cvećare u Banji</h2>
+    <p>Magic In je počeo ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------.</p>
+    <p>Bla Bla Bla BlaBlaBlaBlaBlaBlaBlaBlaBlaBla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla</p>
+    <p class="about-signature">Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla.“
+      <span>Ranka Žerađanin, tata mata firme Rade samo radnik na plati</span>
+    </p>
+  </div>
+</section>
+
+<section class="collections" id="buketi">
+  <div class="section-head reveal">
+    <span class="eyebrow">Kolekcije</span>
+    <h2>Cveće za svaki trenutak</h2>
+    <p>Od svečanih venčanja do malih pažnji za nekog dragog — pogledajte šta najčešće slažemo.</p>
+  </div>
+  <div class="coll-grid">
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?q=80&w=800&auto=format&fit=crop" alt="Svadbeni buket belog cveća">
+      <div class="coll-overlay">
+        <span class="cat">Venčanja</span>
+        <h3>Svadbeni buketi</h3>
+        <p>Buketi, dekoracija stola i cvetni lukovi za vaš dan.</p>
+      </div>
+    </div>
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?q=80&w=800&auto=format&fit=crop" alt="Šareni rođendanski buket">
+      <div class="coll-overlay">
+        <span class="cat">Rođendani</span>
+        <h3>Rođendanski aranžmani</h3>
+        <p>Živopisne kombinacije koje donose osmeh.</p>
+      </div>
+    </div>
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?q=80&w=800&auto=format&fit=crop" alt="Sezonsko poljsko cveće">
+      <div class="coll-overlay">
+        <span class="cat">Sezonsko</span>
+        <h3>Cveće sezone</h3>
+        <p>Ono što baš sada cveta u okolini Banje.</p>
+      </div>
+    </div>
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?q=80&w=800&auto=format&fit=crop" alt="Sobne biljke u saksijama">
+      <div class="coll-overlay">
+        <span class="cat">Za dom</span>
+        <h3>Sobne biljke</h3>
+        <p>Zelenilo koje traje i čisti vazduh u prostoru.</p>
+      </div>
+    </div>
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1509937528035-ad76254b0356?q=80&w=800&auto=format&fit=crop" alt="Elegantan korporativni aranžman">
+      <div class="coll-overlay">
+        <span class="cat">Poslovno</span>
+        <h3>Korporativni aranžmani</h3>
+        <p>Dekoracija za otvaranja, hotele i poslovne prostore.</p>
+      </div>
+    </div>
+    <div class="coll-card reveal">
+      <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?q=80&w=800&auto=format&fit=crop" alt="Suvo cveće u boci">
+      <div class="coll-overlay">
+        <span class="cat">Trajno</span>
+        <h3>Suvo cveće</h3>
+        <p>Aranžmani koji ostaju uz vas mesecima.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="occasions" id="prigode">
+  <div class="occ-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow">Prilike</span>
+      <h2>Cveće za sve što slavite</h2>
+      <p>Recite nam priliku, a mi ćemo predložiti pravu kombinaciju boja i mirisa.</p>
+    </div>
+    <div class="occ-grid">
+      <div class="occ-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v6M9 6h6M6 21h12l-1.2-9H7.2L6 21z"/></svg>
+        <h4>Venčanja</h4>
+      </div>
+      <div class="occ-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21c0-4 3-6 8-6s8 2 8 6M9 10a3 3 0 106 0 3 3 0 00-6 0zM12 3v3"/></svg>
+        <h4>Rođendani</h4>
+      </div>
+      <div class="occ-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-9.5-9C.5 8 3 4 7 4c2 0 4 1.2 5 3 1-1.8 3-3 5-3 4 0 6.5 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg>
+        <h4>Dan zaljubljenih</h4>
+      </div>
+      <div class="occ-card reveal">
+         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="14" r="6"/><path d="M9.5 10.5C9 8 10 6 12 5c2 1 3 3 2.5 5.5M12 20v-1"/></svg>
+        <h4>8. mart</h4>
+      </div>
+      <div class="occ-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v4H4zM6 8v12h12V8"/></svg>
+        <h4>Poslovni događaji</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="t-quote-mark reveal">“</div>
+  <div class="t-slide reveal" id="tSlide">
+    <p class="t-text" id="tText">Naručila sam buket u poslednji čas za majčin rođendan i stigao je u roku od sat vremena, lepši nego na slici.</p>
+    <strong class="t-name" id="tName">Jovana Petrović</strong>
+    <div class="t-role" id="tRole">Vrnjačka Banja</div>
+  </div>
+  <div class="t-dots" id="tDots"></div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="contact-info reveal">
+    <span class="eyebrow">Kontakt</span>
+    <h3 style="margin-top:10px;">Posetite nas ili poručite online</h3>
+    <div class="info-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-11a7 7 0 10-14 0c0 4.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <div><strong>Kraljevačka</strong><span>Vrnjačka Banja, Srbija</span></div>
+    </div>
+    <div class="info-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <div><strong>Pon – Sub: 08:00 – 20:00</strong><span>Nedelja: 09:00 – 15:00</span></div>
+    </div>
+    <div class="info-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 3a2 2 0 01-.5 2.1L8 10a16 16 0 006 6l1.2-1.3a2 2 0 012.1-.5c1 .3 2 .5 3 .7a2 2 0 011.7 2z"/></svg>
+      <div><strong>+381 64 1204 906</strong><span>Pozovite ili pišite na Viber</span></div>
+    </div>
+    <div class="info-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <div><strong>cvecaramagic@gmail.com</strong><span>Odgovaramo tokom radnog dana</span></div>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/cvecaramagicin/" aria-label="Instagram" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4h-2a4 4 0 00-4 4v3H7v3h2v6h3v-6h2.5l.5-3H12V8a1 1 0 011-1h2z"/></svg></a>
+    </div>
+  </div>
+
+  <form class="contact-form reveal" id="orderForm">
+    <h3>Poruči buket</h3>
+    <p>Popunite formu i javićemo se u toku dana da potvrdimo detalje i vreme isporuke.</p>
+    <div class="form-row">
+      <div class="field">
+        <label for="ime">Ime i prezime</label>
+        <input id="ime" type="text" placeholder="Vaše ime" required>
+      </div>
+      <div class="field">
+        <label for="tel">Telefon</label>
+        <input id="tel" type="tel" placeholder="06X XXX XXXX" required>
+      </div>
+    </div>
+    <div class="field">
+      <label for="prilika">Prilika</label>
+      <input id="prilika" type="text" placeholder="Npr. rođendan, venčanje, godišnjica...">
+    </div>
+    <div class="field">
+  <label for="vrstaCveca">Vrsta cveća</label>
+  <select id="vrstaCveca">
+    <option value="">Izaberite vrstu cveća</option>
+    <option value="ruze">Ruže</option>
+    <option value="tulipani">Tulipani</option>
+    <option value="lale">Lale</option>
+    <option value="zumbuli">Zumbuli</option>
+    <option value="orhideje">Orhideje</option>
+    <option value="mesano">Mešani sezonski buket</option>
+    <option value="ne-znam">Nisam siguran/na — predložite vi</option>
+  </select>
+</div>
+    <div class="field">
+      <label for="poruka">Poruka na kartici</label>
+      <textarea id="poruka" rows="3" placeholder="Napišite šta bi trebalo da stoji na čestitki (opciono)"></textarea>
+    </div>
+    <button type="submit" class="form-submit">Pošalji porudžbinu</button>
+    <div class="form-note" id="formNote">Hvala! Vaša porudžbina je primljena — javljamo se uskoro. 🌸</div>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Magic <em>In</em> — cvećara, Vrnjačka Banja</div>
+    <div>© 2026 Magic In</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
